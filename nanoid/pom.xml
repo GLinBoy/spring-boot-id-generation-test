@@ -30,8 +30,8 @@
         <java.version>27</java.version>
         <maven.compiler.proc>full</maven.compiler.proc>
         <editorconfig.version>0.2.0</editorconfig.version>
-        <modelmapper.version>3.2.6</modelmapper.version>
-        <springdoc.version>3.0.3</springdoc.version>
+        <modelmapper.version>3.2.8</modelmapper.version>
+        <springdoc.version>3.2.1</springdoc.version>
         <jnanoid-enhanced.version>main-SNAPSHOT</jnanoid-enhanced.version>
     </properties>
     <repositories>
